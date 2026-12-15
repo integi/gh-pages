@@ -1,4 +1,670 @@
----
-layout: home
-author_profile: true
----
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Wojciech Kurpanik, Integi. Aplikacje, rozszerzenia i integracje Comarch ERP XL z systemami WMS, automatyzacja obiegu dokumentów i raporty SQL.">
+  <title>Integi — Aplikacje i integracje dla Comarch ERP XL</title>
+  <link rel="icon" href="assets/images/sygnet.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/flow.css">
+  <script defer src="assets/js/flow.js"></script>
+  <script defer src="assets/js/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Przejdź do treści</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" class="svg-defs">
+  <defs>
+    <!-- Glass, enamel and polished white surfaces shared by the isometric illustrations. -->
+    <linearGradient id="ice" x1="0" y1="0" x2=".95" y2="1">
+      <stop stop-color="#f6fbff"/><stop offset=".54" stop-color="#fff"/><stop offset="1" stop-color="#e1efff"/>
+    </linearGradient>
+    <linearGradient id="porcelain" x1="0" x2="1">
+      <stop stop-color="#b9d8fa"/><stop offset=".025" stop-color="#e9f4ff"/><stop offset=".22" stop-color="#d8ebff"/>
+      <stop offset=".46" stop-color="#b1d3f7"/><stop offset=".5" stop-color="#c1defe"/><stop offset=".55" stop-color="#8ebbed"/>
+      <stop offset=".95" stop-color="#acd0fb"/><stop offset=".995" stop-color="#d5ebff"/><stop offset="1" stop-color="#aed6ff"/>
+    </linearGradient>
+    <linearGradient id="water" x1=".1" y1=".1" x2=".75" y2=".84">
+      <stop stop-color="#9adfff"/><stop offset=".38" stop-color="#228cff"/><stop offset=".68" stop-color="#006de0"/><stop offset="1" stop-color="#2ab6ff"/>
+    </linearGradient>
+    <linearGradient id="cobalt" x1="0" x2="1">
+      <stop stop-color="#0062db"/><stop offset=".04" stop-color="#0e8bff"/><stop offset=".22" stop-color="#0070eb"/>
+      <stop offset=".46" stop-color="#0052c3"/><stop offset=".50" stop-color="#136beb"/><stop offset=".54" stop-color="#003aa0"/>
+      <stop offset=".93" stop-color="#005bcc"/><stop offset=".99" stop-color="#007df3"/>
+    </linearGradient>
+    <linearGradient id="blueface" x1=".1" y1=".05" x2=".85" y2="1">
+      <stop stop-color="#53c2ff"/><stop offset=".33" stop-color="#098eff"/><stop offset=".8" stop-color="#0061d4"/><stop offset="1" stop-color="#0052c1"/>
+    </linearGradient>
+    <linearGradient id="abyss" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#123f82"/><stop offset=".6" stop-color="#002468"/><stop offset="1" stop-color="#001039"/>
+    </linearGradient>
+    <linearGradient id="rightWall" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#709de0"/><stop offset=".5" stop-color="#9ec9fa"/><stop offset="1" stop-color="#d7ecff"/>
+    </linearGradient>
+    <linearGradient id="server" x1="0" x2="1">
+      <stop stop-color="#0275e9"/><stop offset=".15" stop-color="#24afff"/><stop offset=".46" stop-color="#007aeb"/>
+      <stop offset=".83" stop-color="#0049b9"/><stop offset="1" stop-color="#003491"/>
+    </linearGradient>
+    <radialGradient id="occlusion">
+      <stop stop-color="#1755af" stop-opacity=".55"/><stop offset="1" stop-color="#2360ab" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur6" x="-60%" y="-90%" width="220%" height="280%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blur12" x="-55%" y="-90%" width="210%" height="280%"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="blur20" x="-55%" y="-90%" width="210%" height="280%"><feGaussianBlur stdDeviation="20"/></filter>
+
+    <path id="plinth-face" d="M-70 -7 -12 -39Q0 -45 12 -39L70 -7Q82 0 70 7L12 39Q0 45 -12 39L-70 7Q-82 0 -70 -7Z"/>
+    <g id="plinth">
+      <use href="#plinth-face" transform="translate(4 24)" fill="#3475d4" opacity=".21" filter="url(#blur12)"/>
+      <use href="#plinth-face" transform="translate(1 17)" fill="#3c74b7" opacity=".3" filter="url(#blur6)"/>
+      <use href="#plinth-face" y="12" fill="#699fe6" stroke="#88b9f4"/>
+      <path d="M-76 0v11q0 3.5 6 7l58 32q12 6 24 0l58-32q6-3.5 6-7V0Z" fill="url(#porcelain)"/>
+      <use href="#plinth-face" y="1.5" fill="#deedff" stroke="#cbe3ff"/>
+      <use href="#plinth-face" fill="url(#ice)" stroke="white" stroke-width="2"/>
+      <ellipse cx="1" cy="3" rx="66" ry="27" fill="url(#occlusion)" opacity=".68"/>
+    </g>
+
+    <!-- Database discs -->
+    <g id="disk">
+      <ellipse rx="39" ry="16.5" cy="7" fill="#003b9d"/>
+      <path d="M-42 -19V0a42 19 0 1 0 84 0v-19Z" fill="url(#server)"/>
+      <ellipse rx="42" ry="19" cy="-19" fill="url(#water)" stroke="#7ed2ff" stroke-width="1"/>
+      <path d="M-42 0a42 19 0 0 0 84 0" fill="none" stroke="#5bbbff" stroke-width="1.4"/>
+      <g fill="#c1fbff"><circle cx="-29" cy="3" r="1.8"/><circle cx="-22" cy="6" r="1.8"/></g>
+    </g>
+    <g id="model-db">
+      <use href="#disk" y="-13"/><use href="#disk" y="-38"/><use href="#disk" y="-63"/>
+      <ellipse rx="41" ry="18.5" cy="-82" fill="url(#water)" stroke="#bce9ff" stroke-width="1.5"/>
+      <ellipse rx="35" ry="15" cy="-82" fill="url(#blueface)" opacity=".48"/>
+      <path d="M-30 -74Q-12 -65 15 -69" fill="none" stroke="#9beaff" opacity=".8"/>
+    </g>
+
+    <!-- Warehouse, loading dock and the crates by the door -->
+    <g id="crate">
+      <path d="M-10 -16 0 -21.5 10 -16 0 -10.5Z" fill="#65c7ff"/>
+      <path d="M-10 -16 0 -10.5V1L-10 -4.5Z" fill="url(#blueface)"/>
+      <path d="M10 -16 0 -10.5V1L10 -4.5Z" fill="#0048b4"/>
+      <path d="M-5 -13.2 5 -18.7" fill="none" stroke="#f8fcff" stroke-width="2.2"/>
+    </g>
+    <g id="model-wms">
+      <path d="M-50 -4 5 26 52 0 0 -29Z" fill="#3264a1" opacity=".27" filter="url(#blur6)"/>
+      <path d="M-49 -49 1 -76 50 -49 0 -21Z" fill="#d2e7ff"/>
+      <path d="M-49 -49V-6L2 22V-23Z" fill="url(#rightWall)" stroke="#a2c6ee"/>
+      <path d="M2 -23V22L50 -5V-49L26 -73Z" fill="#edf6ff"/>
+      <path d="M-48 -42 1 -15V-6L-48 -33Z" fill="#0e64d4"/>
+      <path d="M-44 -38 -3 -15" fill="none" stroke="#86d6ff" stroke-width="2.2" stroke-dasharray="6 3.2"/>
+      <path d="M-43 -26v22m10-16V1m10-15V6m10-15V11M-3 -4v22" stroke="#a7cae8" fill="none" stroke-width="1"/>
+      <path d="M-55 -48 -28 -98 27 -68 0 -18Z" fill="url(#blueface)"/>
+      <path d="M-55 -48v5L0 -13v-5Z" fill="#0051b8"/>
+      <path d="M-43 -42 -17 -91m-16 55 27 -49m-15 55 27 -49m-16 55 27 -49" stroke="#71caff" stroke-width="1.5" opacity=".62"/>
+      <path d="M0 -18 27 -68 55 -46 55 -41 27 -62 0 -13Z" fill="#003c9a"/>
+      <path d="M-28 -98 -1 -77 55 -46 27 -68Z" fill="#0059bb"/>
+      <path d="M12 16V-21L40 -36V1L36 3V-29L16 -18V14Z" fill="#216ac2"/>
+      <path d="M16 -18 36 -29V3L16 14Z" fill="#092f70"/>
+      <path d="M16 -15 36 -26M16 -10 36 -21M16 -5 36 -16" stroke="#4285d9" stroke-width="2"/>
+      <path d="M22 -44 30 -48V-39L22 -35Z" fill="#95c7ff"/>
+      <use href="#crate" x="-26" y="13"/><use href="#crate" x="-14" y="20"/><use href="#crate" x="-14" y="7"/>
+    </g>
+
+    <!-- Import file with a folded corner -->
+    <g id="model-xml">
+      <path d="M-42 -6 15 24 42 13 -15 -19Z" fill="#165699" opacity=".36" filter="url(#blur6)"/>
+      <g transform="matrix(.95 .51 0 1 -15 -42)">
+        <rect x="-28" y="-45" width="60" height="80" rx="4" fill="url(#rightWall)" stroke="#a8d1fc"/>
+        <rect x="-33" y="-41" width="60" height="80" rx="4" fill="url(#ice)" stroke="#90c2ff"/>
+        <path d="M-23 -29H9m-32 8H5" stroke="#9bccf2" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <g transform="matrix(.96 .5 0 1 8 -34)">
+        <path d="M-29 40 34 36V-24L15 -45H-27Q-30 -45 -34 -41Z" fill="#75ceff"/>
+        <path d="M28 -22 34 -24V34Q34 38 28 42Z" fill="#0044ac"/>
+        <path d="M-29 -41H10L29 -21V37Q29 42 24 42H-29Q-34 42 -34 37V-36Q-34 -41 -29 -41Z" fill="url(#blueface)" stroke="#4aa5ff" stroke-width="1"/>
+        <path d="M10 -41V-26Q10 -21 15 -21H29Z" fill="#b9edff"/>
+        <path d="M-14 -7 -24 3 -14 13M9 -7 19 3 9 13M2 -11 -6 17" stroke="white" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-22 26H10" fill="none" stroke="#8ad4ff" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Chart in axonometric view -->
+    <g id="model-chart">
+      <path d="M-46 12 -18 28 51 -11 27 -25Z" fill="#3360a3" opacity=".45" filter="url(#blur6)"/>
+      <g transform="translate(26 -5)">
+        <path d="M-19 -9V-82L0 -72V1Z" fill="url(#blueface)"/><path d="M19 -9V-82L0 -72V1Z" fill="#0148b3"/>
+        <path d="M-19 -82 0 -93 19 -82 0 -71Z" fill="#56c4ff"/>
+      </g>
+      <g transform="translate(2 8)">
+        <path d="M-19 -10V-60L0 -50V1Z" fill="#0092ff"/><path d="M19 -10V-60L0 -50V1Z" fill="#0064db"/>
+        <path d="M-19 -60 0 -71 19 -60 0 -49Z" fill="#77deff"/>
+      </g>
+      <g transform="translate(-22 21)">
+        <path d="M-19 -10V-39L0 -29V1Z" fill="#59bbff"/><path d="M19 -10V-39L0 -29V1Z" fill="#0782e8"/>
+        <path d="M-19 -39 0 -50 19 -39 0 -28Z" fill="#a2e8ff"/>
+      </g>
+    </g>
+  </defs>
+</svg>
+
+  <header class="site-head" id="header">
+    <div class="wrap head-inner">
+      <a class="brand" href="#start" aria-label="Integi — początek strony">
+        <img src="assets/images/integi.svg" alt="Integi" width="145" height="41">
+      </a>
+      <nav id="menu" aria-label="Menu główne"><a class="nav-link" href="#oferta">Oferta</a>
+<a class="nav-link" href="#wspolpraca">Współpraca</a>
+<a class="nav-link" href="#o-integi">O Integi</a>
+<a class="nav-link" href="#technologie">Technologie</a></nav>
+      <a class="btn contact-link" href="#kontakt"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2Z"/></svg>Kontakt</a>
+      <button id="nav-button" class="nav-button" aria-label="Otwórz menu" aria-controls="menu" aria-expanded="false" hidden><span></span></button>
+    </div>
+    <div class="reading-progress" aria-hidden="true"></div>
+  </header>
+  <main id="main">
+    <section class="section start" id="start" aria-labelledby="title-start">
+      <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Programowanie i wdrożenia</p>
+      <h1 id="title-start">Aplikacje i integracje dla <em>Comarch ERP XL</em></h1>
+      <div class="lead"><p>Integruję systemy, automatyzuję procesy i tworzę oprogramowanie dopasowane do potrzeb Twojej firmy.</p>
+</div>
+      <div class="actions"><a class="btn primary" href="#oferta">Zobacz ofertę</a><a class="btn secondary" href="#wspolpraca">Jak pracuję</a></div>
+    </div>
+    <div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="network" viewBox="0 0 760 620" role="group" aria-label="Połączone systemy. Przejdź do szczegółów rozwiązania.">
+  <defs>
+    <linearGradient id="glass" x1=".03" y1=".1" x2=".95" y2=".84">
+      <stop stop-color="#fff"/><stop offset=".23" stop-color="#d8efff"/><stop offset=".58" stop-color="#7dcaff"/><stop offset=".94" stop-color="#b9e8ff"/>
+    </linearGradient>
+    <linearGradient id="glassEdge">
+      <stop stop-color="#70baff"/><stop offset=".06" stop-color="#bce6ff"/><stop offset=".42" stop-color="#67acff"/>
+      <stop offset=".5" stop-color="#b5ecff"/><stop offset=".56" stop-color="#48a4ff"/><stop offset=".96" stop-color="#8ecfff"/><stop offset="1" stop-color="#58b9ff"/>
+    </linearGradient>
+    <linearGradient id="logoTop" x1=".04" y1=".1" x2=".7" y2=".94">
+      <stop stop-color="#24afff"/><stop offset=".52" stop-color="#007eef"/><stop offset="1" stop-color="#005cce"/>
+    </linearGradient>
+    <linearGradient id="ceramic" x1=".1" y1="0" x2=".82" y2="1">
+      <stop stop-color="#e4f2ff"/><stop offset=".3" stop-color="#fff"/><stop offset=".64" stop-color="#fbfdff"/><stop offset="1" stop-color="#e0f0ff"/>
+    </linearGradient>
+    <path id="top" d="M-163 -13 -25 -89 Q0 -103 25 -89 L163 -13 Q187 0 163 13 L25 89 Q0 103 -25 89 L-163 13 Q-187 0 -163 -13Z"/>
+    <path id="edge" d="M-175 0V22Q-175 28.5 -163 35L-25 111Q0 125 25 111L163 35Q175 28.5 175 22V0L0 -47Z"/>
+    <path id="shine" d="M-175 0Q-175 6.5 -163 13L-25 89Q0 103 25 89L163 13Q175 6.5 175 0" fill="none" stroke-linecap="round"/>
+    <path id="mark-disc" d="M207 43a207 207 0 1 1-207-207V43Z"/>
+    <path id="mark-corner" d="M0-250H293V43H207A207 207 0 0 0 0-164Z"/>
+    <g id="mark" transform="matrix(.246 .136 -.246 .136 13 -4)">
+      <use href="#mark-disc" fill="url(#logoTop)"/>
+      <use href="#mark-corner" fill="url(#abyss)"/>
+    </g>
+    <g id="mark-side" transform="matrix(.246 .136 -.246 .136 13 -4)">
+      <use href="#mark-disc" fill="#0055b7"/>
+      <use href="#mark-corner" fill="#000e36"/>
+    </g>
+    <g id="point">
+      <ellipse rx="9" ry="5" fill="#359fff" opacity=".22"/>
+      <ellipse rx="5.6" ry="3.3" fill="#007be9" stroke="#f7fcff" stroke-width="1.7"/>
+    </g>
+    <g id="pip">
+      <path d="M-8 -3 0 -7.5 8 -3 0 1.5Z" fill="#62caff"/>
+      <path d="M-8 -3 0 1.5V10L-8 5.5Z" fill="#0095ff"/>
+      <path d="M8 -3 0 1.5V10L8 5.5Z" fill="#005dd4"/>
+    </g>
+    <g id="weave" stroke-linejoin="round">
+      <path d="M348 332 152 225Q143 220 143 210V188"/>
+      <path d="M409 295 497 247Q506 242 506 231V220Q506 211 516 205L588 166"/>
+      <path d="M368 334 282 381Q273 386 264 381L252 375Q243 370 234 375L141 426Q132 431 132 443V453"/>
+      <path d="M426 337 494 374Q504 379 516 373L528 366Q537 361 550 368L625 409"/>
+    </g>
+  </defs>
+  <g stroke="#80b7f5" stroke-width="1.3" fill="none">
+    <g opacity=".46">
+      <path d="M22 347 135 285Q145 280 155 285L222 322Q232 328 243 322L481 191Q489 187 489 179V142Q489 133 498 128L710 12"/>
+      <path d="M39 363 131 312Q139 308 149 313L211 347Q218 352 227 347L354 277"/>
+      <path d="M8 166 248 298M153 75 361 190Q368 194 377 189L446 151Q458 145 458 137V110Q458 99 467 94L558 44"/>
+      <path d="M174 551 413 421 546 494Q555 499 565 494L753 390"/>
+      <path d="M235 562 324 513Q334 507 343 512L483 589M61 488 174 550"/>
+      <path d="M245 130 315 91Q324 86 333 91L467 165M633 135 695 169Q704 174 704 186V205Q704 215 695 220L584 281"/>
+      <path d="M556 315 630 274Q640 269 650 274L742 325M640 450 716 492"/>
+      <path d="M5 403 38 421Q47 426 57 420L131 379M394 548 429 529Q438 524 448 529L512 564"/>
+    </g>
+    <g opacity=".94" stroke-dasharray="3.5 6" stroke-linecap="round">
+      <path d="M50 403 178 333 241 367M116 222 62 252 137 294M432 175 337 123 287 150"/>
+      <path d="M605 219 729 287M487 405 587 461 532 491M201 443 361 531Q372 537 382 531L430 505"/>
+      <path d="M273 116 354 72M465 292 610 213M66 531 133 494M549 505 600 533 704 476"/>
+    </g>
+  </g>
+  <g fill="#89bdfa">
+    <circle cx="153" cy="75" r="3"/><circle cx="446" cy="151" r="3"/><circle cx="155" cy="285" r="3"/>
+    <circle cx="38" cy="421" r="3"/><circle cx="695" cy="220" r="3.5"/><circle cx="334" cy="510" r="3"/><circle cx="694" cy="465" r="3"/>
+  </g>
+  <g stroke-linecap="round" fill="none">
+    <use href="#weave" stroke="#f7fcff" stroke-width="6"/>
+    <use href="#weave" stroke="#319bff" stroke-width="2.6"/>
+    <use href="#weave" class="data-path" stroke="#a8f4ff" stroke-width="3.2" stroke-dasharray="17 126"/>
+  </g>
+  <use href="#point" x="195" y="249"/><use href="#point" x="522" y="202"/>
+  <use href="#point" x="194" y="397"/><use href="#point" x="564" y="376"/>
+  <use href="#point" x="135" y="285"/><use href="#point" x="704" y="186"/>
+  <use href="#point" x="429" y="529"/><use href="#point" x="245" y="130"/>
+  <use href="#pip" transform="translate(353 94) scale(.8)"/>
+  <use href="#pip" transform="translate(663 259) scale(.95)"/>
+  <use href="#pip" transform="translate(79 329) scale(.65)"/>
+  <use href="#pip" transform="translate(509 513) scale(1.05)"/>
+  <use href="#pip" transform="translate(245 504) scale(.67)"/>
+
+  <a class="station" href="#tech-database" aria-label="Bazy danych" transform="translate(139 204)">
+    <title>Bazy danych</title>
+    <g class="float"><use href="#plinth"/><use href="#model-db"/></g>
+  </a>
+  <a class="station" href="#wms" aria-label="Integracje z systemami WMS" transform="translate(591 171)">
+    <title>Integracje z systemami WMS</title>
+    <g class="float"><use href="#plinth"/><use href="#model-wms"/></g>
+  </a>
+  <g transform="translate(379 0)" class="stack">
+    <use href="#top" y="430" fill="#2c68c6" opacity=".28" filter="url(#blur20)"/>
+    <use href="#top" y="405" fill="#1c74de" opacity=".44" filter="url(#blur12)"/>
+    <g class="plate plate-base">
+      <g transform="translate(0 380)">
+        <use href="#edge" fill="url(#glassEdge)" stroke="#92cdff" stroke-width="1.2"/>
+        <use href="#shine" y="21" stroke="#c7edff" stroke-width="2"/>
+        <use href="#top" fill="url(#glass)" stroke="#f5fdff" stroke-width="2.4"/>
+        <use href="#top" transform="scale(.95)" fill="none" stroke="#edfaff" stroke-width="1.35"/>
+        <use href="#top" transform="translate(0 -8) scale(.87)" fill="#007efa" opacity=".66" filter="url(#blur12)"/>
+      </g>
+    </g>
+    <g class="plate plate-blue">
+      <g transform="translate(0 319)">
+        <use href="#edge" fill="url(#cobalt)" stroke="#057deb" stroke-width="1"/>
+        <use href="#shine" y="21" stroke="#4ccfff" stroke-width="2" opacity=".88"/>
+        <use href="#top" fill="url(#water)" stroke="#00a0fe" stroke-width="2"/>
+        <use href="#shine" stroke="#a3edff" stroke-width="2"/>
+        <use href="#top" transform="scale(.94)" fill="none" stroke="#94e9ff" stroke-width="1.4"/>
+        <use href="#top" transform="translate(0 -12) scale(.86)" fill="#0043ad" opacity=".7" filter="url(#blur12)"/>
+        <path d="M39 95 52 88M60 84 73 77M81 73 94 66" stroke="#90fbff" fill="none" stroke-width="3.6" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g class="plate plate-top">
+      <g transform="translate(0 252)">
+        <use href="#edge" fill="url(#porcelain)" stroke="#c4e1ff" stroke-width="1"/>
+        <use href="#shine" y="21.4" stroke="#ffffff" stroke-width="1.6"/>
+        <use href="#shine" y="16" stroke="#9bcfff" stroke-width="1" opacity=".65"/>
+        <use href="#top" y="2.5" fill="#daeaff"/>
+        <use href="#top" fill="url(#ceramic)" stroke="#fff" stroke-width="3"/>
+        <use href="#top" transform="scale(.942)" fill="none" stroke="#dbecff" stroke-width="1"/>
+        <g transform="translate(-26 -2)">
+          <use href="#mark-side" y="12" opacity=".33" filter="url(#blur6)"/>
+          <use href="#mark-side" y="7"/><use href="#mark-side" y="5"/><use href="#mark-side" y="3"/><use href="#mark-side" y="1"/>
+          <use href="#mark"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <a class="station" href="#xml" aria-label="Import dokumentów z plików" transform="translate(132 449)">
+    <title>Import dokumentów z plików</title>
+    <g class="float"><use href="#plinth"/><use href="#model-xml"/></g>
+  </a>
+  <a class="station" href="#raporty" aria-label="Raporty i wizualizacja danych" transform="translate(623 415)">
+    <title>Raporty i wizualizacja danych</title>
+    <g class="float"><use href="#plinth"/><use href="#model-chart"/></g>
+  </a>
+</svg>
+</div>
+    <figure class="flow" data-default="przeplyw" data-direction="in" aria-label="Wymiana danych z systemem ERP" hidden>
+      <svg width="0" height="0" class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <path id="integi-part-0" d="M664.18,542.89c0,114.4-92.7,207.1-207.1,207.1c-114.35,0-207.06-92.7-207.06-207.1
+		c0-114.35,92.7-207.1,207.06-207.1v207.1H664.18z"/><path id="integi-part-1" d="M749.97,250.01v292.88h-85.79c0-114.35-92.7-207.1-207.1-207.1v-85.79H749.97z"/>
+      <g id="integi-face"><use href="#integi-part-0" fill="#007EE5"/><use href="#integi-part-1" fill="#001340"/></g>
+    </defs>
+  </svg>
+      <div class="flow-graphic" role="group" aria-label="Wybierz system lub kanał integracji">
+        <div class="net-scene" data-scene="przeplyw" hidden><svg viewBox="0 0 760 500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Geometria. Wspólna rama dla aplikacji, moduły i rejestr jako zawartość. -->
+    <path id="geo-frame" fill="#001340" fill-rule="evenodd" d="M6 3.5h20a4 4 0 0 1 4 4v17a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4v-17a4 4 0 0 1 4-4Zm-1 7V24a1.5 1.5 0 0 0 1.5 1.5h19A1.5 1.5 0 0 0 27 24V10.5Zm3-3.4a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 1 1 2.3 0Zm4.2 0a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 1 1 2.3 0Z"/>
+    <g id="geo-ext" fill="#007EE5">
+      <use href="#geo-frame"/>
+      <path d="M10.5 12.5H15V17h-4.5ZM10.5 19H15v4.5h-4.5ZM17 19h4.5v4.5H17Z"/>
+      <circle cx="19.25" cy="14.75" r="2.25"/>
+    </g>
+    <g id="geo-erp" fill="#007EE5">
+      <use href="#geo-frame"/>
+      <path d="M8 13h5v10H8ZM15 13h9v4h-9ZM15 19h9v4h-9Z"/>
+    </g>
+    <g id="geo-db">
+      <ellipse cx="16" cy="7" rx="11.5" ry="4.65" fill="#007EE5"/>
+      <path fill="#001340" d="M4.5 11.6C10 15 22 15 27.5 11.6V16c0 6.1-23 6.1-23 0ZM4.5 20.5c5.5 3.4 17.5 3.4 23 0V25c0 6.2-23 6.2-23 0Z"/>
+    </g>
+    <g id="geo-file">
+      <path fill="#001340" fill-rule="evenodd" d="M8.5 2H17v8.25A2.75 2.75 0 0 0 19.75 13H27v13.5A3.5 3.5 0 0 1 23.5 30h-15A3.5 3.5 0 0 1 5 26.5v-21A3.5 3.5 0 0 1 8.5 2ZM10 17v2.25h12V17ZM10 22v2.25h8V22Z"/>
+      <path fill="#007EE5" d="M19.2 2l8.2 8.8h-8.2Z"/>
+    </g>
+    <g id="geo-api">
+      <path fill="#001340" d="M12 3v4H9.8A1.8 1.8 0 0 0 8 8.8v2.5c0 2.25-.64 3.85-2.35 4.7C7.36 16.85 8 18.45 8 20.7v2.5A1.8 1.8 0 0 0 9.8 25H12v4H9.6C5.9 29 4 27.1 4 23.5V21c0-2.2-.8-3.1-3-3.1v-3.8c2.2 0 3-.9 3-3.1V8.5C4 4.9 5.9 3 9.6 3Z" id="geo-brace"/>
+      <use href="#geo-brace" transform="translate(32 0) scale(-1 1)"/>
+      <circle cx="16" cy="16" r="3.6" fill="#007EE5"/>
+    </g>
+    <marker id="geo-arrow" markerUnits="userSpaceOnUse" orient="auto-start-reverse"
+            markerWidth="18" markerHeight="18" refX="12" refY="9">
+      <path d="M5 2l7 7-7 7" fill="none" stroke="#548FCE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g data-lane="db">
+    <path class="net-road" d="M159 201C192 201 155 74 230 74"/>
+    <path class="net-wave" data-stage="external" pathLength="100" d="M159 201C192 201 155 74 230 74"/>
+    <path class="net-road" d="M312 74H320C383 74 350 201 373 201H387"/>
+    <path class="net-wave" data-stage="channel" pathLength="100" d="M312 74H320C383 74 350 201 373 201H387"/>
+  </g><g data-lane="files">
+    <path class="net-road" d="M159 226H232"/>
+    <path class="net-wave" data-stage="external" pathLength="100" d="M159 226H232"/>
+    <path class="net-road" d="M310 226H387"/>
+    <path class="net-wave" data-stage="channel" pathLength="100" d="M310 226H387"/>
+  </g><g data-lane="api">
+    <path class="net-road" d="M159 251C219 251 185 378 222 378"/>
+    <path class="net-wave" data-stage="external" pathLength="100" d="M159 251C219 251 185 378 222 378"/>
+    <path class="net-road" d="M320 378C383 378 350 251 373 251H387"/>
+    <path class="net-wave" data-stage="channel" pathLength="100" d="M320 378C383 378 350 251 373 251H387"/>
+  </g><g data-lane="erp">
+    <path class="net-road" d="M540 226H602"/>
+    <path class="net-wave" data-stage="erp" pathLength="100" d="M540 226H602"/>
+  </g>
+  <g data-terminal="external" transform="translate(97 226)">
+    <g class="net-model"><use href="#geo-ext" transform="scale(3.625) translate(-16 -16)"/></g>
+  </g>
+  <g data-object="db" transform="translate(271 74)">
+    <g class="net-model"><use href="#geo-db" transform="scale(2.5) translate(-16 -16)"/></g>
+  </g>
+  <g data-object="files" transform="translate(271 226)">
+    <g class="net-model"><use href="#geo-file" transform="scale(2.5) translate(-16 -16)"/></g>
+  </g>
+  <g data-object="api" transform="translate(271 378)">
+    <g class="net-model"><use href="#geo-api" transform="scale(2.5) translate(-16 -16)"/></g>
+  </g>
+
+  <!-- Wspólny łuk pochodzi z granatowej części sygnetu. Impuls jest oddzielną warstwą. -->
+  <g data-terminal="hub" transform="translate(463 226)">
+    <g class="net-model">
+      <g transform="scale(.26) translate(-500 -500)">
+        <use href="#integi-face"/>
+        <path class="net-join" fill="#75CBFF" d="M457.08 335.79V542.89H664.18c0-114.35-92.7-207.1-207.1-207.1Z"/>
+      </g>
+    </g>
+  </g>
+  <g data-terminal="erp" transform="translate(664 226)">
+    <g class="net-model"><use href="#geo-erp" transform="scale(3.625) translate(-16 -16)"/></g>
+  </g>
+</svg>
+<button type="button" class="net-label endpoint external-label" style="left:12.763157894736842%;top:60.8%" data-endpoint="external" aria-pressed="false" title="Pokaż opis systemu">
+        <span>System zewnętrzny</span><small>Źródło danych</small></button><button type="button" class="net-label" style="left:35.6578947368421%;top:27.4%" data-channel="db" aria-pressed="false"><span>Bazy danych</span></button><button type="button" class="net-label" style="left:35.6578947368421%;top:57.8%" data-channel="files" aria-pressed="false"><span>Pliki</span></button><button type="button" class="net-label" style="left:35.6578947368421%;top:88.2%" data-channel="api" aria-pressed="false"><span>REST API</span></button><button type="button" class="net-label" style="left:60.921052631578945%;top:60.8%" data-channel="hub" aria-label="Integracje. Pokaż wszystkie kanały" title="Pokaż wszystkie kanały"><span>Integracje</span></button><button type="button" class="net-label endpoint erp-label" style="left:87.36842105263159%;top:60.8%" data-endpoint="erp" aria-pressed="false" title="Pokaż opis systemu">
+        <span>System ERP</span><small>Odbiorca danych</small></button></div><div class="net-scene" data-scene="orbita" hidden><svg viewBox="0 0 760 500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="orb-sky">
+      <stop stop-color="#128cfa" stop-opacity=".8"/><stop offset=".54" stop-color="#008fff" stop-opacity=".32"/><stop offset="1" stop-color="#006fd5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb-ball" cx=".28" cy=".2" r=".89">
+      <stop stop-color="#55d5ff"/><stop offset=".21" stop-color="#067aed"/><stop offset=".63" stop-color="#043796"/>
+      <stop offset=".84" stop-color="#002568"/><stop offset=".95" stop-color="#016ee1"/><stop offset="1" stop-color="#52dbff"/>
+    </radialGradient>
+    <linearGradient id="orb-border" x1="0" x2="1" y1="0" y2=".9">
+      <stop stop-color="#c1fcff"/><stop offset=".29" stop-color="#3297fa"/><stop offset=".58" stop-color="#3278d6"/><stop offset=".86" stop-color="#00b6ff"/><stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <linearGradient id="orb-shine" x1=".2" x2=".49" y1=".1" y2=".72">
+      <stop stop-color="white" stop-opacity=".74"/><stop offset=".6" stop-color="#aeefff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="orb-shell" x1=".25" y1="0" x2=".85" y2="1">
+      <stop stop-color="#2372c7"/><stop offset=".21" stop-color="#064997"/><stop offset=".56" stop-color="#05285c"/>
+      <stop offset=".89" stop-color="#012351"/><stop offset="1" stop-color="#0060b4"/>
+    </linearGradient>
+    <linearGradient id="arc-light">
+      <stop stop-color="#65defe" stop-opacity=".03"/><stop offset=".52" stop-opacity=".7" stop-color="#1cacff"/><stop offset="1" stop-color="#8fdaff" stop-opacity=".05"/>
+    </linearGradient>
+    <g id="orb-dock">
+      <circle r="82" fill="url(#orb-sky)" opacity=".72"/>
+      <circle r="66" fill="none" stroke="#52caff" stroke-opacity=".43" stroke-dasharray="1 6" stroke-width="2.3"/>
+      <circle r="56" fill="url(#orb-shell)" stroke="url(#orb-border)" stroke-width="2.5"/>
+      <circle r="50" fill="none" stroke="#c1f3ff" opacity=".14"/>
+      <path d="M-50 -19A54 54 0 0 1 43 -32Q-9 -28 -42 33A54 54 0 0 1 -50 -19Z" fill="url(#orb-shine)" opacity=".52"/>
+    </g>
+    <g id="orb-star">
+      <circle r="8" fill="#33ccff" filter="url(#blur6)"/><circle r="3" fill="#d0ffff"/>
+    </g>
+    <g id="orb-cursor" fill="none" stroke="#61ddff" stroke-width="2.5" stroke-linecap="round">
+      <path d="M-109 -24A112 112 0 0 1 -20 -110M109 24A112 112 0 0 1 20 110"/>
+      <use href="#orb-star" x="-109" y="-24"/><use href="#orb-star" x="109" y="24"/>
+    </g>
+  </defs>
+
+  <g transform="translate(380 235)">
+    <ellipse rx="330" ry="215" fill="url(#orb-sky)" opacity=".43"/>
+    <g fill="none" stroke="#53b7f9">
+      <ellipse rx="338" ry="192" stroke-opacity=".43"/>
+      <ellipse rx="350" ry="202" stroke-dasharray="1 9" stroke-linecap="round" stroke-width="2" opacity=".45"/>
+      <ellipse rx="311" ry="179" opacity=".25"/>
+      <ellipse rx="330" ry="115" transform="rotate(-22)" stroke="url(#arc-light)" stroke-width="1.5"/>
+      <ellipse rx="330" ry="115" transform="rotate(22)" stroke="url(#arc-light)" stroke-width="1.5"/>
+      <ellipse rx="294" ry="111" transform="rotate(-22)" stroke-dasharray="5 9" opacity=".25"/>
+      <ellipse rx="294" ry="111" transform="rotate(22)" stroke-dasharray="5 9" opacity=".25"/>
+      <circle r="157" opacity=".22"/><circle r="174" stroke-dasharray="2 11" stroke-linecap="round" opacity=".42"/>
+    </g>
+    <g fill="#78d3ff">
+      <circle cx="-302" cy="-86" r="3"/><circle cx="-48" cy="-149" r="3"/><circle cx="158" cy="0" r="2.6"/>
+      <circle cx="-205" cy="103" r="2.5"/><circle cx="141" cy="111" r="3"/><circle cx="-30" cy="133" r="3"/>
+      <circle cx="294" cy="54" r="2"/><circle cx="106" cy="-180" r="3"/><circle cx="338" cy="-1" r="2.6"/>
+    </g>
+    <use href="#orb-star" x="-130" y="-177"/><use href="#orb-star" x="40" y="-119"/>
+    <use href="#orb-star" x="-333" y="30"/><use href="#orb-star" x="314" y="-71"/>
+    <use href="#orb-star" x="106" y="182"/><use href="#orb-star" x="-59" y="179"/>
+  </g>
+
+  <g data-lane="db">
+       <path class="net-halo" d="M130 106C303 106 207 224 380 224"/>
+       <path class="net-road" d="M130 106C303 106 207 224 380 224"/>
+       <path class="net-wave" pathLength="100" d="M130 106C303 106 207 224 380 224"/>
+       <path class="net-pulse" pathLength="100" d="M130 106C303 106 207 224 380 224"/>
+       <g transform="translate(255 165) rotate(56)"><path class="net-tip" d="M-7 -7 2 0 -7 7"/></g>
+     </g><g data-lane="files">
+       <path class="net-halo" d="M130 363C303 363 207 257 380 257"/>
+       <path class="net-road" d="M130 363C303 363 207 257 380 257"/>
+       <path class="net-wave" pathLength="100" d="M130 363C303 363 207 257 380 257"/>
+       <path class="net-pulse" pathLength="100" d="M130 363C303 363 207 257 380 257"/>
+       <g transform="translate(255 310) rotate(-54)"><path class="net-tip" d="M-7 -7 2 0 -7 7"/></g>
+     </g><g data-lane="api">
+       <path class="net-halo" d="M630 106C457 106 553 224 380 224"/>
+       <path class="net-road" d="M630 106C457 106 553 224 380 224"/>
+       <path class="net-wave" pathLength="100" d="M630 106C457 106 553 224 380 224"/>
+       <path class="net-pulse" pathLength="100" d="M630 106C457 106 553 224 380 224"/>
+       <g transform="translate(505 165) rotate(124)"><path class="net-tip" d="M-7 -7 2 0 -7 7"/></g>
+     </g><g data-lane="erp">
+       <path class="net-halo" d="M380 257C553 257 457 363 630 363"/>
+       <path class="net-road" d="M380 257C553 257 457 363 630 363"/>
+       <path class="net-wave" pathLength="100" d="M380 257C553 257 457 363 630 363"/>
+       <path class="net-pulse" pathLength="100" d="M380 257C553 257 457 363 630 363"/>
+       <g transform="translate(505 310) rotate(54)"><path class="net-tip" d="M-7 -7 2 0 -7 7"/></g>
+     </g>
+  <g transform="translate(380 235)">
+    <circle r="135" fill="none" stroke="#2087ec" stroke-width="8" stroke-opacity=".17"/>
+    <circle r="122" fill="none" stroke="#80d7ff" stroke-width="3" stroke-dasharray="1 8.58" opacity=".57"/>
+    <circle r="112" fill="#0085ff" opacity=".45" filter="url(#blur20)"/>
+    <circle r="112" stroke="#79d8ff" stroke-opacity=".5" fill="#022d73" fill-opacity=".29"/>
+    <use class="net-orbit" href="#orb-cursor"/>
+    <circle r="98" fill="url(#orb-ball)" stroke="#b3f3ff" stroke-width="2"/>
+    <ellipse cy="-44" rx="76" ry="47" fill="url(#orb-shine)" opacity=".63" transform="rotate(-13)"/>
+    <g transform="translate(0 -20)">
+      <circle r="49" fill="#fff"/>
+      <use href="#integi-face" transform="scale(.13244) translate(-500 -500)"/>
+    </g>
+    <path d="M-82 30A87 87 0 0 0 79 36" stroke="#72e4ff" fill="none" stroke-width="2" opacity=".45"/>
+  </g>
+
+  <g data-object="db" transform="translate(130 106)">
+    <g class="net-model">
+      <use href="#orb-dock"/>
+      <g fill="none" stroke="#e6fcff" stroke-width="4" stroke-linecap="round">
+        <ellipse rx="23" ry="9.5" cy="-17" stroke="#82eaff"/>
+        <path d="M-23 -17V17a23 9.5 0 0 0 46 0V-17M-23 0a23 9.5 0 0 0 46 0"/>
+      </g>
+    </g>
+  </g>
+  <g data-object="files" transform="translate(130 363)">
+    <g class="net-model">
+      <use href="#orb-dock"/>
+      <g fill="none" stroke="#e4faff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-23 -9V-19Q-23 -23 -19 -23H-6L2 -15H20Q24 -15 24 -11V-9" stroke="#76e9ff"/>
+        <path d="M-26 -5H26V17Q26 22 21 22H-21Q-26 22 -26 17Z"/>
+        <path d="M-25 -4 0 11 25 -4"/>
+      </g>
+    </g>
+  </g>
+  <g data-object="api" transform="translate(630 106)">
+    <g class="net-model">
+      <use href="#orb-dock"/>
+      <path d="M-12 -24Q-20 -24 -20 -17V-9Q-20 0 -29 0Q-20 0 -20 9V17Q-20 24 -12 24M12 -24Q20 -24 20 -17V-9Q20 0 29 0Q20 0 20 9V17Q20 24 12 24" fill="none" stroke="#eafcff" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+      <g fill="#6feaff"><circle cx="-9" r="2.9"/><circle r="2.9"/><circle cx="9" r="2.9"/></g>
+    </g>
+  </g>
+  <g transform="translate(630 363)">
+    <circle r="90" fill="url(#orb-sky)"/><circle r="67" stroke="#75eaff" stroke-width="1.4" fill="none"/>
+    <circle r="57" fill="url(#ice)" stroke="url(#orb-border)" stroke-width="3"/>
+    <g stroke="#005ab8" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-28" y="-23" width="56" height="39" rx="5"/>
+      <path d="M0 16V25M-12 25H12M-15 5V-2M-5 5V-12M5 5V-6M15 5V-14"/>
+    </g>
+  </g>
+</svg>
+<button type="button" class="net-label" style="left:17.105263157894736%;top:39%" data-channel="db" aria-pressed="false"><span>Bazy danych</span></button><button type="button" class="net-label" style="left:17.105263157894736%;top:90.4%" data-channel="files" aria-pressed="false"><span>Pliki</span></button><button type="button" class="net-label" style="left:82.89473684210526%;top:39%" data-channel="api" aria-pressed="false"><span>REST API</span></button><button type="button" class="net-label" style="left:50%;top:54.4%" data-channel="hub" aria-label="Integracje. Pokaż wszystkie kanały" title="Pokaż wszystkie kanały"><span>Integracje</span></button><button type="button" class="net-label endpoint erp-label" style="left:82.89473684210526%;top:90.4%" data-endpoint="erp" aria-pressed="false" title="Pokaż opis systemu">
+        <span>System ERP</span></button></div>
+      </div>
+      <div class="flow-controls">
+        <div class="flow-mode" role="group" aria-label="Kierunek przepływu">
+          <button type="button" data-way="in" aria-pressed="true">Do ERP</button>
+          <button type="button" data-way="out" aria-pressed="false">Z ERP</button>
+        </div>
+        <button class="flow-play" type="button" aria-label="Wstrzymaj animację">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path class="pause-icon" d="M6 5q0-1 1-1h2q1 0 1 1v14q0 1-1 1H7q-1 0-1-1ZM14 5q0-1 1-1h2q1 0 1 1v14q0 1-1 1h-2q-1 0-1-1Z"/>
+            <path class="play-icon" d="M7 4.5q0-2 1.8-1l12 7.5q1.6 1 0 2l-12 7.5q-1.8 1-1.8-1Z"/>
+          </svg>
+        </button>
+      </div>
+      <figcaption aria-live="polite" aria-atomic="true"><span data-caption="in-all" hidden>Aplikacja integracyjna pobiera dane z systemu zewnętrznego i przekazuje je do systemu ERP.</span><span data-caption="in-db" hidden>Aplikacja integracyjna odczytuje dane z bazy systemu zewnętrznego.</span><span data-caption="in-files" hidden>Aplikacja integracyjna odbiera pliki przesyłane e-mailem lub przez FTP.</span><span data-caption="in-api" hidden>Aplikacja integracyjna pobiera dane przez REST API systemu zewnętrznego.</span><span data-caption="out-all" hidden>Aplikacja integracyjna udostępnia dane z systemu ERP aplikacjom zewnętrznym.</span><span data-caption="out-db" hidden>Aplikacja zewnętrzna odczytuje dane z bazy systemu ERP za pośrednictwem szyny danych lub widoków SQL.</span><span data-caption="out-files" hidden>Aplikacja integracyjna eksportuje dane do plików i wysyła je e-mailem lub przez FTP.</span><span data-caption="out-api" hidden>Aplikacja zewnętrzna pobiera dane z systemu ERP przez REST API aplikacji integracyjnej.</span><span data-caption="systems-external" hidden>Systemy WMS, platformy e-commerce, aplikacje biznesowe i inne systemy informatyczne.</span><span data-caption="systems-erp" hidden>Comarch ERP XL, Comarch ERP Altum, Comarch ERP Optima</span></figcaption>
+    </figure>
+  </div>
+    </section>
+<section class="section oferta" id="oferta" aria-labelledby="title-oferta">
+      <div class="wrap offer-layout">
+    <div class="offer-copy" data-reveal><p class="eyebrow">Oferta</p><h2 id="title-oferta">Wybrane rozwiązania</h2><p>Projektuję i wdrażam oprogramowanie na zamówienie. Oto przykłady rozwiązań, które stworzyłem dla firm korzystających z Comarch ERP XL.</p>
+
+      <button class="toggle-all" type="button" aria-controls="services" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M3 4h12M3 9h8M3 14h8M3 19h12M14.5 11.5h7"/><path d="M18 8v7"/></svg><span>Rozwiń wszystkie</span></button>
+    </div>
+    <div id="services" data-reveal>
+      <details class="service" id="wms" open>
+        <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M2 21V8l10-6 10 6v13h-4V10H6v11Zm4-8h12M6 16h12M6 19h12"/></svg><span>Integracje z systemami WMS</span><i aria-hidden="true"></i></summary>
+        <div class="service-text"><p>Integruję Comarch ERP XL z zewnętrznymi systemami zarządzania magazynem (WMS). Automatyzuję przekazywanie awizacji dostaw i zleceń wydań, a także tworzenie i zatwierdzanie dokumentów magazynowych w ERP XL na podstawie operacji zrealizowanych w WMS.</p>
+</div>
+      </details>
+      <details class="service" id="formularze">
+        <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M3 8h18M7 5.5h.2M7 12h10M7 16h6"/></svg><span>Rozszerzenia interfejsu ERP XL</span><i aria-hidden="true"></i></summary>
+        <div class="service-text"><p>Tworzę dodatki w Dużej Hydrze, które wzbogacają standardowy interfejs Comarch ERP XL o nowe pola, zakładki, przyciski i formularze dostosowane do potrzeb firmy.</p>
+</div>
+      </details>
+      <details class="service" id="logikal">
+        <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M4 3h7v5H4zM13 16h7v5h-7zM7.5 8v7a3.5 3.5 0 0 0 3.5 3.5h2M16 4h4v8m-3-3 3 3 3-3"/></svg><span>Zaawansowane integracje z Comarch ERP XL</span><i aria-hidden="true"></i></summary>
+        <div class="service-text"><p>Stworzyłem aplikację, która na podstawie pliku BOM wyeksportowanego z programu LogiKal automatycznie tworzy technologię produkcyjną, a następnie zakłada zlecenie produkcyjne w Comarch ERP XL.</p>
+</div>
+      </details>
+      <details class="service" id="xml">
+        <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M9 2h5l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3M14 2v6h6M2 12h11m-4-4 4 4-4 4"/></svg><span>Import dokumentów z plików</span><i aria-hidden="true"></i></summary>
+        <div class="service-text"><p>Automatyzuję tworzenie dokumentów w Comarch ERP XL na podstawie danych z plików o różnych formatach, m.in. XML, Excel i CSV. Obsługuję wszystkie typy dokumentów dostępne za pośrednictwem API systemu.</p>
+</div>
+      </details>
+      <details class="service" id="bank">
+        <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M2 8.5h20L12 2Zm1 10h18M2 22h20M5.5 11v5m4.3-5v5m4.4-5v5m4.3-5v5"/></svg><span>Import danych księgowych</span><i aria-hidden="true"></i></summary>
+        <div class="service-text"><p>Automatyzuję import dokumentów księgowych do Comarch ERP XL, w tym wyciągów bankowych i not memoriałowych, a także danych do ewidencji środków trwałych.</p>
+</div>
+      </details>
+      <details class="service" id="dokumenty">
+        <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M8 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h1m1-9h9m-6 4h3"/><rect x="7" y="7" width="15" height="15" rx="2"/><path d="M10 11h8m-8 4h6"/></svg><span>Automatyzacja fakturowania i wysyłki do KSeF</span><i aria-hidden="true"></i></summary>
+        <div class="service-text"><p>Automatyzuję masowe wystawianie faktur sprzedaży (spinaczy) na podstawie dokumentów WZ w Comarch ERP XL oraz ich wysyłkę do KSeF. W szczycie sezonu aplikacja obsługuje <strong>kilkaset dokumentów dziennie</strong>.</p>
+</div>
+      </details>
+      <details class="service" id="korespondencja">
+        <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg><span>Automatyzacja korespondencji e-mail</span><i aria-hidden="true"></i></summary>
+        <div class="service-text"><p>Tworzę aplikacje automatyzujące przygotowanie i wysyłkę wiadomości e-mail wraz z załącznikami. Załączniki generowane są na podstawie szablonów wydruków dowolnych dokumentów z Comarch ERP XL oraz szablonów wizualizacji faktur KSeF.</p>
+</div>
+      </details>
+      <details class="service" id="raporty">
+        <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"/></svg><span>Raporty i wizualizacja danych</span><i aria-hidden="true"></i></summary>
+        <div class="service-text"><p>Tworzę raporty i zestawienia na podstawie danych z Comarch ERP XL. Piszę procedury składowane w T-SQL odpowiedzialne za pobieranie i przetwarzanie danych, a w programie SAP® Crystal Reports® projektuję raporty i ich wizualizacje dostosowane do potrzeb użytkowników.</p>
+</div>
+      </details>
+    </div>
+  </div>
+    </section>
+<section class="section wspolpraca" id="wspolpraca" aria-labelledby="title-wspolpraca">
+      <div class="wrap">
+    <div class="coop-heading" data-reveal><div><p class="eyebrow">Współpraca</p><h2 id="title-wspolpraca">Jak pracuję z firmami</h2></div><p>Pracuję w modelu B2B bezpośrednio z firmami korzystającymi z ERP. Zanim podejmę się projektu, chcę zrozumieć, jak pracuje Twój zespół i co ma się zmienić.</p>
+</div>
+    <div class="models"><article data-reveal id="wspolpraca-konkretne-zadanie">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="m7.5 12 3 3 6-6"/></svg><h3>Konkretne zadanie</h3><p>Masz już pomysł na dodatek lub integrację? Mogę pracować na podstawie gotowej specyfikacji albo wspólnie z Twoim zespołem doprecyzować wymagania.</p>
+</article><article data-reveal id="wspolpraca-prowadzenie-prac-programistycznych">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><h3>Prowadzenie prac programistycznych</h3><p>Analizuję potrzeby użytkowników i doradzam, kiedy wystarczy konfiguracja systemu ERP, a kiedy potrzebna jest dedykowana aplikacja. Przygotowuję specyfikację, piszę kod i wdrażam rozwiązanie. Po wdrożeniu odpowiadam za jego utrzymanie i dalszy rozwój.</p>
+</article>
+    </div>
+  </div>
+    </section>
+<section class="section o-integi" id="o-integi" aria-labelledby="title-o-integi">
+      <div class="wrap profile-layout" data-reveal>
+    <div><p class="eyebrow">O Integi</p><h2 id="title-o-integi">Wojciech Kurpanik</h2><p class="role">Programista .NET i założyciel Integi</p>
+      <p class="city"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>Bielsko-Biała</p></div>
+    <div class="bio"><p>Od sierpnia 2021 roku prowadzę Integi. Wcześniej przez 12 lat pracowałem w firmie wdrożeniowej, gdzie zdobywałem doświadczenie w zakresie systemów ERP, przede wszystkim Comarch ERP XL.</p>
+<p>Zaczynałem od wsparcia użytkowników, następnie zajmowałem się doradztwem, wdrożeniami i analizą biznesową. Poznałem w praktyce procesy zachodzące w przedsiębiorstwach oraz zależności między sprzedażą, zakupami, gospodarką magazynową, produkcją i księgowością.</p>
+<p>Programowanie było naturalnym krokiem w moim rozwoju zawodowym. Z czasem objąłem stanowisko głównego programisty. Dziś łączę wiedzę techniczną z doświadczeniem wdrożeniowym i zrozumieniem procesów biznesowych.</p>
+</div>
+  </div>
+    </section>
+<section class="section technologie" id="technologie" aria-labelledby="title-technologie">
+      <div class="wrap">
+    <div data-reveal><p class="eyebrow">Technologie</p><h2 id="title-technologie">Środowisko pracy</h2></div>
+    <div class="tools"><article data-reveal id="technologie-systemy-erp">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><div><h3>Systemy ERP</h3><p>Comarch ERP XL, Comarch ERP Altum, Comarch ERP Optima.</p>
+</div></article><article data-reveal id="technologie-programowanie-aplikacji">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="m7 6-5 6 5 6m10-12 5 6-5 6M14 3l-4 18"/></svg><div><h3>Programowanie aplikacji</h3><p>C#, .NET, WPF, MVVM, WinForms.</p>
+</div></article><article data-reveal id="tech-database">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><ellipse cx="12" cy="6" rx="8.5" ry="3.5"/><path d="M3.5 6v12a8.5 3.5 0 0 0 17 0V6M3.5 12a8.5 3.5 0 0 0 17 0"/></svg><div><h3>Bazy danych</h3><p>Microsoft SQL Server, T-SQL.</p>
+</div></article><article data-reveal id="technologie-raportowanie">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"/></svg><div><h3>Raportowanie</h3><p>SAP Crystal Reports.</p>
+</div></article><article data-reveal id="technologie-biblioteki-komercyjne">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M3 4h4v16H3Zm7 0h4v16h-4Zm6 1 3-1 3 15-3 1Z"/></svg><div><h3>Biblioteki komercyjne</h3><p>DevExpress.</p>
+</div></article><article data-reveal id="technologie-sztuczna-inteligencja">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M12 7c.8 5.7 2.5 7.2 8 8-5.5.8-7.2 2.3-8 8-.8-5.7-2.5-7.2-8-8 5.5-.8 7.2-2.3 8-8ZM5 2v6m-3-3h6m11-3v6m-3-3h6"/></svg><div><h3>Sztuczna inteligencja</h3><p>W pracy programistycznej korzystam z ChatGPT i Codex.</p>
+</div></article>
+    </div>
+  </div>
+    </section>
+<section class="section kontakt" id="kontakt" aria-labelledby="title-kontakt">
+      <div class="wrap contact-inner" data-reveal>
+    <div><p class="eyebrow">Kontakt</p><h2 id="title-kontakt">Masz pomysł na dodatek lub integrację?</h2><p>Porozmawiajmy o Twoim projekcie.</p>
+</div>
+    <div class="linkedin-contact">
+      <a class="linkedin-profile" href="https://www.linkedin.com/in/wojciech-kurpanik/" target="_blank" rel="noopener noreferrer"
+         aria-label="Wojciech Kurpanik — LinkedIn (otwiera się w nowej karcie)">
+        <img src="assets/images/LI-In-Bug.png" width="635" height="540" alt="LinkedIn">
+      </a>
+      <span>Wojciech Kurpanik</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+    </div>
+  </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot-inner">
+      <a href="#start" class="brand" aria-label="Integi — powrót na początek"><img src="assets/images/integi.svg" alt="Integi" width="112" height="32"></a>
+      <div class="company-details">
+        <strong>© 2026 Integi Wojciech Kurpanik</strong>
+
+      </div>
+      <a class="back" href="#start">Wróć na górę</a>
+    </div>
+    <div class="wrap legal">
+      <p>Integi jest niezależnym dostawcą usług programistycznych i wdrożeniowych.</p>
+      <p>SAP i Crystal Reports są znakami towarowymi lub zarejestrowanymi znakami towarowymi SAP SE lub jej podmiotów powiązanych w Niemczech i innych krajach. Microsoft, Excel i SQL Server są znakami towarowymi grupy spółek Microsoft. Pozostałe wymienione znaki towarowe należą do ich właścicieli.</p>
+    </div>
+  </footer>
+</body>
+</html>

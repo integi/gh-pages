@@ -1,0 +1,201 @@
+/* This switcher appears only in the local comparison view. */
+.compare {
+  display:flex;align-items:center;justify-content:center;gap:18px;padding:8px;
+  color:#334e6b;background:#eef4fc;border-bottom:1px solid #dfeaf7;
+  font:700 14px/1.2 Lato,sans-serif;
+}
+.compare>div,.flow-mode {display:flex;align-items:stretch}
+.compare>div {border:1px solid #cfdeee;background:white;border-radius:9px;padding:3px}
+.compare button {min-width:96px;padding:7px 17px;border-radius:6px;color:#294968}
+.compare button:hover {background:#e8f4ff;color:var(--blue)}
+.compare button[aria-pressed=true] {background:#005bb2;color:white}
+.compare button:focus-visible {outline-offset:1px}
+.start[data-illustration="orbita"] {
+  background:radial-gradient(ellipse 52% 96% at 75% 51%,#073c83 0%,#012251 54%,transparent 99%),
+    linear-gradient(115deg,#001237 5%,#001a4c 92%);
+  color:#d5e6fc;
+}
+.start[data-illustration="orbita"]::before {opacity:.23;mask-image:radial-gradient(ellipse 52% 88% at 75% 47%,black,transparent)}
+[data-illustration=orbita] .eyebrow {color:#81d6ff}
+[data-illustration=orbita] .eyebrow::before {background:#36b8ff}
+[data-illustration=orbita] h1 {color:white}
+[data-illustration=orbita] h1 em {color:#57c7ff}
+[data-illustration=orbita] .primary {background:#fff;color:#003e95}
+[data-illustration=orbita] .secondary {color:white;border-color:#76a4d5;background:#0d4c8f33}
+[data-illustration=orbita] .secondary:hover {background:#337ac166}
+[data-illustration=orbita] :focus-visible {outline-color:#80deff}
+@media(min-width:761px) {
+  .start:has(.flow:not([hidden])) .hero-inner {padding-block:26px 36px}
+  .start:has(.flow:not([hidden])) .hero-copy {flex-shrink:0}
+}
+.flow {
+  --beam:#128af5;--hot:#fff;--ambient:#1664d9;--node:#132f54;--hint:#395a7f;
+  --control:#fff;--edge:#b4d2ec;--on:#005bb2;--active:#fff;--caption:#28496f;
+  margin:0 -4% 0 -4%;width:54%;position:relative;flex:none;color:var(--node);
+}
+[data-illustration=orbita] .flow {
+  --beam:#46ceff;--hot:#fff;--ambient:#38ceff;--node:#f5fbff;--hint:#d6e8ff;
+  --control:#072458;--edge:#5285bd;--on:#87ddff;--active:#002452;--caption:#d5eaff;
+}
+.flow-graphic {position:relative;aspect-ratio:760/500;container-type:inline-size}
+.net-scene {position:absolute;inset:0}
+.net-scene svg {width:100%;height:auto;overflow:visible;display:block}
+.net-scene [data-lane] {fill:none;stroke-linecap:round;stroke-linejoin:round}
+.net-road {stroke-width:3.3;stroke:var(--beam)}
+.net-halo {stroke:var(--ambient);stroke-width:9;opacity:.13}
+[data-scene=orbita] .net-halo {stroke-width:13;filter:url(#blur6);opacity:.69}
+.net-tip {stroke:var(--beam);stroke-width:4;transform-origin:0 0}
+[data-direction=out] .net-tip {transform:rotate(180deg)}
+.net-wave {stroke-width:10;stroke:var(--beam);stroke-dasharray:.2 49.8}
+.net-pulse {stroke:var(--hot);stroke-width:6;stroke-dasharray:.2 49.8}
+[data-scene=orbita] .net-pulse {stroke-width:7}
+[data-scene=orbita] :is(.net-wave,.net-pulse) {animation:travel 3.3s linear infinite!important}
+[data-scene=orbita] [data-lane=files] :is(.net-wave,.net-pulse) {animation-delay:-.74s!important}
+[data-scene=orbita] [data-lane=api] :is(.net-wave,.net-pulse) {animation-delay:-1.27s!important}
+[data-scene=orbita] [data-lane=erp] :is(.net-wave,.net-pulse) {animation-delay:-.53s!important}
+.net-orbit {animation:orbit-turn 27s linear infinite!important}
+.net-scene :is([data-object],[data-lane]) {transition:opacity .28s}
+.net-model {transition:transform .32s cubic-bezier(.15,.55,.3,1)}
+[data-lane].is-muted {opacity:.15}
+[data-lane].is-muted :is(.net-wave,.net-pulse) {visibility:hidden}
+[data-object].is-muted {opacity:.6}
+[data-object].is-chosen .net-model {transform:translateY(-7px)}
+[data-lane].is-chosen .net-road {stroke-width:4}
+@keyframes travel {to {stroke-dashoffset:-100}}
+@keyframes orbit-turn {to {transform:rotate(360deg)}}
+.net-label {
+  position:absolute;transform:translate(-50%,-50%);white-space:nowrap;line-height:1.15;
+  color:var(--node);font-weight:700;font-size:clamp(13px,1.08vw,16px);
+  text-align:center;isolation:isolate;border-radius:28px;display:block;
+}
+[data-scene=orbita] button.net-label[data-channel]:not([data-channel=hub]) {
+  padding:5px 11px;background:var(--control);box-shadow:0 3px 14px -6px #236bae44;
+  border:1px solid var(--edge);
+}
+/* Keep the icon and the text in the same keyboard and touch target. */
+button.net-label::before {content:'';position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:max(100%,17cqw);height:20cqw;z-index:-1}
+[data-scene=orbita] button.net-label[data-channel]:not([data-channel=hub]) span {display:flex;gap:7px;align-items:center}
+[data-scene=orbita] button.net-label[data-channel]:not([data-channel=hub]) span::before {content:'';width:6px;height:6px;border-radius:50%;background:var(--beam)}
+[data-scene=orbita] button.net-label.is-chosen:not([data-channel=hub]) {background:var(--on);color:var(--active);border-color:transparent}
+button.net-label.is-chosen span::before {background:currentColor!important}
+.net-label[data-channel=hub],.erp-label {font-size:clamp(14px,1.15vw,17px);padding:4px 0}
+.net-label:is([data-channel=hub],.endpoint):hover span,.net-label.endpoint.is-chosen span {text-decoration:underline;text-underline-offset:4px}
+/* Two applications, three transfer methods and the Integi mark. */
+.start[data-illustration=przeplyw]::before {opacity:.16}
+[data-illustration=przeplyw] .flow figcaption {text-wrap:balance}
+[data-scene=przeplyw] {--beam:#007ee5;--cycle:4s}
+[data-scene=przeplyw] .net-road {stroke:#82b5ea;stroke-width:2.6;marker-end:url(#geo-arrow)}
+[data-direction=out] [data-scene=przeplyw] .net-road {marker-end:none;marker-start:url(#geo-arrow)}
+/* All segments share a clock, including muted paths. Only the overlap is animated inside the sign. */
+[data-scene=przeplyw] .net-wave {stroke-width:12;stroke-dasharray:.05 108;opacity:0}
+.net-join {opacity:0;--stage:join-pulse}
+[data-stage=external] {--stage:from-system}
+[data-stage=channel] {--stage:via-channel}
+[data-stage=erp] {--stage:to-erp}
+[data-scene=przeplyw] :is(.net-wave,.net-join) {animation:var(--stage) var(--cycle) linear infinite!important}
+@keyframes from-system {
+  0% {stroke-dashoffset:0;opacity:0}
+  3%,19% {opacity:1}
+  22%,100% {stroke-dashoffset:-100;opacity:0}
+}
+@keyframes via-channel {
+  0%,22% {stroke-dashoffset:0;opacity:0}
+  25%,41% {opacity:1}
+  44%,100% {stroke-dashoffset:-100;opacity:0}
+}
+@keyframes join-pulse {
+  0%,40%,76%,100% {opacity:0}
+  48%,66% {opacity:1}
+}
+@keyframes to-erp {
+  0%,66% {stroke-dashoffset:0;opacity:0}
+  70%,90% {opacity:1}
+  95%,100% {stroke-dashoffset:-100;opacity:0}
+}
+.flow[data-direction=out] :is(.net-wave,.net-pulse,.net-orbit,.net-join) {animation-direction:reverse!important}
+.flow:is(.paused,.stopped) :is(.net-wave,.net-pulse,.net-orbit,.net-join) {animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce) {
+  [data-scene=przeplyw] :is(.net-wave,.net-join) {animation-delay:calc(-.5 * var(--cycle))!important}
+}
+[data-scene=przeplyw] .net-model {transition:transform .28s ease}
+[data-scene=przeplyw] [data-object].is-chosen .net-model {transform:scale(1.09)}
+[data-scene=przeplyw] [data-lane].is-muted {opacity:.25}
+[data-scene=przeplyw] [data-lane].is-chosen .net-road {stroke:#428fdf;stroke-width:3.4}
+[data-scene=przeplyw] button.net-label {color:var(--navy);font-size:clamp(13px,2.4cqw,16px);padding:3px 4px;line-height:1.26}
+[data-scene=przeplyw] button.net-label[data-channel]:not([data-channel=hub]) {color:#264967}
+[data-scene=przeplyw] button.net-label[data-channel]:not([data-channel=hub])::before {width:max(100%,14cqw);height:19.2cqw}
+[data-scene=przeplyw] button.net-label.is-chosen {color:var(--blue)}
+[data-scene=przeplyw] button.net-label.is-chosen span {text-decoration:underline;text-underline-offset:4px}
+[data-scene=przeplyw] button.net-label:is(.endpoint,[data-channel=hub]) {
+  transform:translateX(-50%);padding:4px 0;font-size:clamp(13px,2.5cqw,17px);
+}
+[data-scene=przeplyw] button.endpoint {width:25.4cqw;white-space:normal}
+[data-scene=przeplyw] button.endpoint::before {width:20cqw;bottom:100%;height:22cqw}
+[data-scene=przeplyw] button.endpoint span {text-wrap:balance;display:block}
+[data-scene=przeplyw] button.endpoint small {display:block;margin-top:5px;font:400 clamp(12px,2.17cqw,15px)/1.2 Lato,sans-serif;color:var(--ink)}
+[data-scene=przeplyw] button.is-source small {color:var(--blue);font-weight:700}
+[data-scene=przeplyw] button.net-label[data-channel=hub]::before {width:22cqw;height:27cqw;bottom:100%}
+[data-scene=przeplyw]:has(.external-label:hover) [data-terminal=external] .net-model,
+[data-scene=przeplyw]:has(.erp-label:hover) [data-terminal=erp] .net-model,
+[data-scene=przeplyw]:has([data-channel=hub]:hover) [data-terminal=hub] .net-model {transform:scale(1.04)}
+[data-illustration=przeplyw] .flow-controls {margin-top:5px}
+[data-scene=orbita] .net-label::before {height:21cqw}
+[data-scene=orbita] .net-label[data-channel=hub]::before {width:24cqw;height:18cqw}
+[data-scene=orbita] .net-label[data-channel=hub] {font-size:clamp(12px,1.05vw,16px)}
+.flow-controls {display:flex;align-items:center;justify-content:center;gap:12px;margin:12px auto;position:relative}
+.flow-mode,.flow-play {background:var(--control);border-radius:24px;border:1px solid var(--edge)}
+.flow-mode {padding:3px;box-shadow:0 7px 18px -8px #06357727}
+.flow-mode button {font-size:15px;line-height:1.3;font-weight:700;color:var(--hint);border-radius:24px;padding:9px 22px;min-width:98px}
+.flow-mode button[aria-pressed=true] {color:var(--active);background:var(--on)}
+.flow-mode button:hover:not([aria-pressed=true]),.flow-play:hover {box-shadow:inset 0 0 0 2px var(--beam)}
+.flow-play {display:grid;place-items:center;width:45px;height:45px;color:var(--on)}
+.flow:not(.paused) .play-icon,.flow.paused .pause-icon {display:none}
+.flow figcaption {min-height:3em;font-size:16px;line-height:1.5;color:var(--caption);text-align:center;max-width:32em;text-wrap:pretty;margin:0 auto}
+@media(max-width:1140px) {
+  .flow {margin-left:-3%;width:53%}
+  [data-scene=orbita] button.net-label[data-channel]:not([data-channel=hub]) {padding:4px 9px}
+  .flow figcaption {font-size:15px;min-height:4.5em}
+}
+@media(min-width:761px) and (max-width:930px) {
+  .flow {width:51.5%;margin-left:-3%}
+  .flow .net-label {font-size:12px}
+  .flow [data-scene=orbita] .net-label[data-channel=hub] {font-size:11px}
+}
+@media(max-width:760px) {
+  .compare {gap:10px;font-size:13px}
+  .compare button {min-width:0;padding:8px 14px}
+  .flow {margin:25px 0 34px;align-self:center;width:min(107%,490px)}
+  .flow .net-label {font-size:13px}
+  .flow figcaption {padding:0 3.5%;min-height:4.5em}
+  .flow-controls {margin-block:17px 12px}
+  .flow-mode button {min-width:86px;padding:9px 16px}
+  .flow [data-scene=orbita] .net-label[data-channel=hub] {font-size:12px}
+  .start[data-illustration=orbita] {background:radial-gradient(ellipse 90% 50% at 50% 67%,#073b7d 0%,transparent 82%),#00143b}
+  .start[data-illustration=orbita]::before {mask-image:linear-gradient(transparent 30%,#000 65%,transparent)}
+}
+@media(max-width:500px) {
+  .compare>span {display:none}
+  .flow {width:108%}
+  .flow .net-label,.flow .erp-label {font-size:12px}
+  [data-scene=orbita] button.net-label[data-channel]:not([data-channel=hub]) {padding:4px 7px}
+  [data-scene=orbita] button.net-label[data-channel]:not([data-channel=hub]) span {gap:5px}
+  .flow [data-scene=orbita] .net-label[data-channel=hub] {font-size:clamp(10px,2.7vw,12px)}
+}
+@media(max-width:365px) {
+  .flow .net-label,.flow .erp-label {font-size:11px}
+  [data-scene=orbita] button.net-label[data-channel]:not([data-channel=hub]) {padding-inline:6px}
+  [data-illustration=przeplyw] .flow figcaption {min-height:6em}
+}
+@container (max-width:480px) {
+  [data-scene=przeplyw] button.endpoint span {max-width:6.5em;min-height:2.52em;margin:auto}
+  [data-scene=przeplyw] button.erp-label span {max-width:5em}
+  [data-scene=przeplyw] button.endpoint small {font-size:clamp(10.5px,3cqw,12px);margin-top:3px}
+  [data-scene=przeplyw] button.net-label,[data-scene=przeplyw] button.net-label:is(.endpoint,[data-channel=hub]) {font-size:clamp(11px,3.2cqw,13px)}
+  [data-scene=przeplyw] button.net-label[data-channel]:not([data-channel=hub]) {padding:2px 0}
+  [data-scene=przeplyw] button.net-label[data-channel]:not([data-channel=hub])::before {height:19.8cqw}
+}
+@media print {
+  .compare,.flow-controls {display:none}
+  .net-scene * {animation:none!important}
+  .start[data-illustration=orbita] {print-color-adjust:exact}
+}
