@@ -1,7 +1,7 @@
 ---
 title: "Integi Wojciech Kurpanik"
 layout: splash
-permalink: /
+published: false
 override_splash: true
 
 intro:
